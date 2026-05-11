@@ -1,0 +1,54 @@
+\documentclass[10pt, letterpaper]{article}
+
+% Packages
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{amsmath}
+\usepackage[margin=1in]{geometry}
+\usepackage[backend=biber,style=apa]{biblatex}
+
+% Extra config
+\addbibresource{bibliography.bib}
+\hypersetup{
+  colorlinks=true,   % false: boxed links; true: colored text
+  linkcolor=blue,    % color of internal links (sections, pages, etc.)
+  citecolor=blue,   % color of citation links
+  urlcolor=blue,  % color of URL links
+  filecolor=blue,    % color of file links
+  pdfborder={0 0 0}, % remove border around links (if colorlinks=false)
+}
+
+% Title information
+\title{My Document}
+\author{Author Name}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+This is a minimal abstract.
+\end{abstract}
+
+\section{Introduction}
+This is the introduction section \parencite{knuth1984}.
+
+\section{Methods}
+Describe your methods here.
+
+\begin{figure}[htpb]
+    \centering
+    \includegraphics[width=0.6\textwidth]{example-image-a}
+    \caption{Example figure caption}
+    \label{fig:example}
+\end{figure}
+
+\section{Results}
+Present your results here.
+
+\printbibliography
+
+\end{document}

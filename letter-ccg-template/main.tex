@@ -1,0 +1,56 @@
+\documentclass[10pt, letterpaper]{letter}
+
+% Packages
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{amsmath}
+\usepackage[margin=1in]{geometry}
+\usepackage[backend=biber,style=apa]{biblatex}
+
+% Extra config
+\addbibresource{bibliography.bib}
+\hypersetup{
+  colorlinks=true,   % false: boxed links; true: colored text
+  linkcolor=blue,    % color of internal links (sections, pages, etc.)
+  citecolor=blue,   % color of citation links
+  urlcolor=blue,  % color of URL links
+  filecolor=blue,    % color of file links
+  pdfborder={0 0 0}, % remove border around links (if colorlinks=false)
+}
+
+% Add letter paper
+\usepackage{eso-pic}
+\AddToShipoutPictureBG{%
+  \includegraphics[width=\paperwidth, height=\paperheight]{img/membretado.pdf}
+}
+
+% Letter-specific data
+\signature{Your Name}            % appears after closing
+\address{Your Address \\ City, Postal Code \\ Country}
+\date{\today}                    % or write a custom date
+
+\begin{document}
+\begin{letter}{Recipient's Name \\ Recipient's Title \\ Company/Institution \\ Address Line 1 \\ City, Postal Code}
+
+\opening{Dear Mr./Ms./Dr. Last Name:}
+
+This is the body of your formal letter. You can write several paragraphs.
+The figure from your original document can be included here if needed, but
+usually letters do not contain figures unless strictly necessary.
+
+Continue with your message. Use \texttt{\textbackslash parencite} if you need
+citations, but a formal letter rarely includes a bibliography. If you must,
+add it after the closing with \texttt{\textbackslash printbibliography} and
+load \texttt{biblatex} in the preamble.
+
+\closing{Sincerely,}
+
+\ps{P.S. You can add a postscript here.}
+\encl{List of enclosures: \\ - Document 1 \\ - Document 2}
+
+\end{letter}
+\end{document}
